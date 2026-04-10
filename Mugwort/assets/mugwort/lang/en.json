@@ -1,0 +1,38 @@
+{
+  "mugwort:item-mugwortfibers": "Mugwort Fibers",
+
+  "mugwort:item-mugwort-*": "Mugwort Buds",
+
+  "mugwort:item-seeds-mugwort-*": "Mugwort Seeds",
+
+  "mugwort:block-crop-mugwort-*-9": "Mature Mugwort",
+  "mugwort:block-crop-mugwort-*-*": "Growing Mugwort",
+
+  "Mugwort Grade: {0}": "Mugwort Grade: {0}",
+
+  "mugwort:item-pipebit-oak": "Oak Pipe Bit",
+  "mugwort:item-pipebit-birch": "Birch Pipe Bit",
+  "mugwort:item-pipebit-pine": "Pine Pipe Bit",
+  "mugwort:item-pipebit-maple": "Maple Pipe Bit",
+  "mugwort:item-pipebit-cypress": "Cypress Pipe Bit",
+  "mugwort:item-pipebit-larch": "Larch Pipe Bit",
+  "mugwort:item-pipebit-acacia": "Acacia Pipe Bit",
+
+  "mugwort:item-pipestem-copper": "Copper Pipe Stem",
+  "mugwort:item-pipestem-tinbronze": "Tin Bronze Pipe Stem",
+  "mugwort:item-pipestem-bismuthbronze": "Bismuth Bronze Pipe Stem",
+  "mugwort:item-pipestem-blackbronze": "Black Bronze Pipe Stem",
+  "mugwort:item-pipestem-silver": "Silver Pipe Stem",
+  "mugwort:item-pipestem-gold": "Gold Pipe Stem",
+
+  "mugwort:item-pipechamber-bent-iron": "Iron Bent Pipe Chamber",
+  "mugwort:item-pipechamber-bent-meteoriciron": "Meteoric Iron Bent Pipe Chamber",
+  "mugwort:item-pipechamber-bent-steel": "Steel Bent Pipe Chamber",
+
+  "mugwort:item-pipechamber-poker-iron": "Iron Bent Pipe Chamber",
+  "mugwort:item-pipechamber-poker-meteoriciron": "Meteoric Iron Bent Pipe Chamber",
+  "mugwort:item-pipechamber-poker-steel": "Steel Bent Pipe Chamber",
+
+  "mugwort:item-pipe-bent-*-*-*": "Mugwort Bent Pipe",
+  "mugwort:item-pipe-poker-*-*-*": "Mugwort Poker Pipe"
+}

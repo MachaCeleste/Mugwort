@@ -1,0 +1,132 @@
+{
+  "code": "pipe",
+  "class": "ItemMugwortPipe",
+  "variantgroups": [
+    {
+      "code": "type",
+      "states": [ "bent", "poker" ]
+    },
+    {
+      "code": "chamber",
+      "states": [ "iron", "meteoriciron", "steel" ]
+    },
+    {
+      "code": "stem",
+      "states": [ "copper", "tinbronze", "bismuthbronze", "blackbronze", "silver", "gold" ]
+    },
+    {
+      "code": "bit",
+      "states": [ "oak", "birch", "pine", "maple", "baldcypress", "larch", "acacia" ]
+    }
+  ],
+  "behaviorsByType": {
+    "*": [
+      {
+        "name": "GroundStorable",
+        "properties": {
+          "layout": "Quadrants",
+          "collisionBox": {
+            "x1": 0,
+            "y1": 0,
+            "z1": 0,
+            "x2": 1,
+            "y2": 0.125,
+            "z2": 1
+          }
+        }
+      }
+    ]
+  },
+  "heldTpUseAnimation": "drink",
+  "maxstacksize": 1,
+  "shape": { "base": "item/pipe/{type}pipe" },
+  "textures": {
+    "chamber": { "base": "game:block/metal/ingot/{chamber}" },
+    "stem": { "base": "game:block/metal/ingot/{stem}" },
+    "bit": { "base": "game:block/wood/debarked/{bit}" }
+  },
+  "attributes": {
+    "handbook": {
+      "groupBy": [ "pipe-*-*-*-*" ]
+    }
+  },
+  "durabilitybytype": {
+    "pipe-*-iron-*-*": 125,
+    "pipe-*-meteoriciron-*-*": 200,
+    "pipe-*-steel-*-*": 500
+  },
+  "creativeinventory": {
+    "general": [ "*" ],
+    "items": [ "*" ]
+  },
+  "guiTransform": {
+    "translation": {
+      "x": 2,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 149,
+      "y": -36,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.1,
+      "z": 0.5
+    },
+    "scale": 3.5
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.575,
+      "y": -0.07,
+      "z": -0.5
+    },
+    "rotation": {
+      "x": 90,
+      "y": 22.5,
+      "z": -90
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1
+  },
+  "groundTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 4.5
+  },
+  "displayable": {
+    "shelf": {
+      "size": {
+        "width": 2,
+        "height": 2,
+        "length": 4
+      },
+      "transform": {
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        }
+      }
+    }
+  }
+}

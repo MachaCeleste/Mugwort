@@ -1,0 +1,26 @@
+{
+  "ingredientPattern": "CSB",
+  "ingredients": {
+    "C": {
+      "type": "item",
+      "code": "pipechamber-bent-*",
+      "name": "chamber"
+    },
+    "S": {
+      "type": "item",
+      "code": "pipestem-*",
+      "name": "stem"
+    },
+    "B": {
+      "type": "item",
+      "code": "pipebit-*",
+      "name": "bit"
+    }
+  },
+  "width": 3,
+  "height": 1,
+  "output": {
+    "type": "item",
+    "code": "pipe-bent-{chamber}-{stem}-{bit}"
+  }
+}

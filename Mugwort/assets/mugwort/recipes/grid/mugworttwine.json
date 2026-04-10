@@ -1,0 +1,15 @@
+{
+  "ingredientPattern": "FFFF",
+  "ingredients": {
+    "F": {
+      "type": "item",
+      "code": "mugwortfibers"
+    }
+  },
+  "width": 2,
+  "height": 2,
+  "output": {
+    "type": "item",
+    "code": "game:flaxtwine"
+  }
+}

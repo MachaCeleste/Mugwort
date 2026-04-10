@@ -1,0 +1,17 @@
+{
+  "$schema": "https://moddbcdn.vintagestory.at/schema/modinfo.latest.json",
+  "type": "Code",
+  "modid": "mugwortpipes",
+  "name": "Mugwort Pipes",
+  "authors": [ "MachaCeleste" ],
+  "description": "Adds mugwort as growable and pipes to smoke the harested plant. Smoking slows insanity.",
+  "version": "1.0.0",
+  "dependencies": {},
+
+  "side": "Universal",
+  "requiredOnClient": true,
+  "requiredOnServer": true,
+
+  "website": "https://ko-fi.com/machaceleste",
+  "iconPath": ""
+}

@@ -1,0 +1,21 @@
+{
+  "ingredientPattern": "KM",
+  "ingredients": {
+    "K": {
+      "type": "item",
+      "code": "game:knife-*",
+      "isTool": true,
+      "toolDurabilityCost": 1
+    },
+    "M": {
+      "type": "block",
+      "code": "game:flower-mugwort-*"
+    }
+  },
+  "width": 2,
+  "height": 1,
+  "output": {
+    "type": "item",
+    "code": "mugwort:seeds-mugwort-1"
+  }
+}

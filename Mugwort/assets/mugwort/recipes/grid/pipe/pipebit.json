@@ -1,0 +1,23 @@
+{
+  "ingredientPattern": "LK",
+  "ingredients": {
+    "L": {
+      "type": "block",
+      "code": "game:debarkedlog-*-ud",
+      "allowedVariants": [ "oak", "birch", "pine", "maple", "baldcypress", "larch", "acacia"],
+      "name": "wood"
+    },
+    "K": {
+      "type": "item",
+      "code": "game:knife-*",
+      "isTool": true,
+      "toolDurabilityCost": 1
+    }
+  },
+  "width": 2,
+  "height": 1,
+  "output": {
+    "type": "item",
+    "code": "pipebit-{wood}"
+  }
+}

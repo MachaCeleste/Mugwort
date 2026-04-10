@@ -1,0 +1,35 @@
+{
+  "ingredient": {
+    "type": "item",
+    "code": "game:ingot-*",
+    "name": "metal",
+    "allowedVariants": [ "iron", "meteoriciron", "steel" ]
+  },
+  "pattern": [
+    [
+      "###__",
+      "#####",
+      "###__"
+    ],
+    [
+      "###__",
+      "#_###",
+      "###__"
+    ],
+    [
+      "###__",
+      "#_###",
+      "###__"
+    ],
+    [
+      "###__",
+      "#_#__",
+      "###__"
+    ]
+  ],
+  "name": "Poker-Pipe chamber part",
+  "output": {
+    "type": "item",
+    "code": "pipechamber-poker-{metal}"
+  }
+}

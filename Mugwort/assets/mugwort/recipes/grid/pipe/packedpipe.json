@@ -1,0 +1,19 @@
+{
+  "ingredientPattern": "MP",
+  "ingredients": {
+    "P": {
+      "type": "item",
+      "code": "*pipe-*-*-*-*"
+    },
+    "M": {
+      "type": "item",
+      "code": "mugwort-*"
+    }
+  },
+  "width": 1,
+  "height": 2,
+  "output": {
+    "type": "item",
+    "code": "pipe-bent-iron-copper-oak"
+  }
+}

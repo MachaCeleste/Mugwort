@@ -1,0 +1,30 @@
+{
+  "ingredient": {
+    "type": "item",
+    "code": "game:ingot-*",
+    "name": "metal",
+    "allowedVariants": [ "copper", "tinbronze", "bismuthbronze", "blackbronze", "silver", "gold" ]
+  },
+  "pattern": [
+    [
+      "####",
+      "####",
+      "####"
+    ],
+    [
+      "####",
+      "____",
+      "####"
+    ],
+    [
+      "####",
+      "####",
+      "####"
+    ]
+  ],
+  "name": "Pipe stem part",
+  "output": {
+    "type": "item",
+    "code": "pipestem-{metal}"
+  }
+}

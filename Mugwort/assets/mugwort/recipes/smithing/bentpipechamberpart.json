@@ -1,0 +1,35 @@
+{
+  "ingredient": {
+    "type": "item",
+    "code": "game:ingot-*",
+    "name": "metal",
+    "allowedVariants": [ "iron", "meteoriciron", "steel" ]
+  },
+  "pattern": [
+    [
+      "###__",
+      "####_",
+      "###__"
+    ],
+    [
+      "###__",
+      "#_###",
+      "###__"
+    ],
+    [
+      "###__",
+      "#_#_#",
+      "###__"
+    ],
+    [
+      "###__",
+      "#_#__",
+      "###__"
+    ]
+  ],
+  "name": "Bent-Pipe chamber part",
+  "output": {
+    "type": "item",
+    "code": "pipechamber-bent-{metal}"
+  }
+}
