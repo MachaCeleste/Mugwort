@@ -54,9 +54,9 @@
   "lightAbsorption": 0,
   "resistance": 0.5,
   "sounds": {
-    "place": "game:block/plant",
-    "break": "game:block/plant",
-    "hit": "game:block/plant"
+    "place": "block/plant",
+    "break": "block/plant",
+    "hit": "block/plant"
   },
   "rainPermeable": false,
   "dropsByType": {
@@ -105,7 +105,7 @@
     ]
   },
   "cropProps": {
-    "requiredNutrient": "P",
+    "requiredNutrient": "K",
     "nutrientConsumption": 44.4,
     "growthStages": 9,
     "totalGrowthMonths": 1.78

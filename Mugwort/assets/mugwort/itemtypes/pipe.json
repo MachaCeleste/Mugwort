@@ -37,7 +37,7 @@
       }
     ]
   },
-  "heldTpUseAnimation": "drink",
+  "heldTpUseAnimation": "yawn",
   "maxstacksize": 1,
   "shape": { "base": "item/pipe/{type}pipe" },
   "textures": {

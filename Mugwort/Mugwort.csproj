@@ -5,6 +5,10 @@
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
     <OutputPath>bin\$(Configuration)\Mods\mod</OutputPath>
     <Nullable>enable</Nullable>
+    <Title>Mugwort Pipes</Title>
+    <Version>1.0.0</Version>
+    <Authors>Macha Celeste</Authors>
+    <Company>Celestial Corp</Company>
   </PropertyGroup>
 
   <ItemGroup>

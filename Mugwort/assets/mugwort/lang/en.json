@@ -1,7 +1,9 @@
 {
   "mugwort:item-mugwortfibers": "Mugwort Fibers",
 
-  "mugwort:item-mugwort-*": "Mugwort Buds",
+  "mugwort:item-mugwort-*-raw": "Fresh Mugwort Buds",
+  "mugwort:item-mugwort-*-dry": "Dry Mugwort Buds",
+  "mugwort:item-mugwort-*-ground": "Ground Mugwort Buds",
 
   "mugwort:item-seeds-mugwort-*": "Mugwort Seeds",
 

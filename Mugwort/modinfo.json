@@ -4,7 +4,7 @@
   "modid": "mugwortpipes",
   "name": "Mugwort Pipes",
   "authors": [ "MachaCeleste" ],
-  "description": "Adds mugwort as growable and pipes to smoke the harested plant. Smoking slows insanity.",
+  "description": "Adds mugwort as growable crop and pipes to smoke the harvested plant. Smoking restores temporal stability.",
   "version": "1.0.0",
   "dependencies": {},
 
@@ -12,6 +12,5 @@
   "requiredOnClient": true,
   "requiredOnServer": true,
 
-  "website": "https://ko-fi.com/machaceleste",
-  "iconPath": ""
+  "website": "https://ko-fi.com/machaceleste"
 }

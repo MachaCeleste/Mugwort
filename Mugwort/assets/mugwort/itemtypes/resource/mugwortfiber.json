@@ -11,7 +11,7 @@
       "name": "GroundStorable",
       "properties": {
         "layout": "Stacking",
-        "placeRemoveSound": "game:sounds/block/plant",
+        "placeRemoveSound": "sounds/block/plant",
         "stackingModel": "game:item/resource/flaxfibers-pile",
         "textures": { "fibers": { "base": "item/resource/fibers" } },
         "modelItemsToStackSizeRatio": 14,

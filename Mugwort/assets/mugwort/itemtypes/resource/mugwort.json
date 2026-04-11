@@ -1,35 +1,15 @@
 {
   "code": "mugwort",
   "class": "ItemMugwortBuds",
-  "attributes": {
-    "displaycaseable": true,
-    "shelvable": true,
-    "displayable": {
-      "shelf": {
-        "size": {
-          "width": 9,
-          "height": 3.5,
-          "length": 9
-        }
-      }
-    },
-    "onDisplayTransform": {
-      "origin": {
-        "x": 0.5,
-        "y": 0,
-        "z": 0.5
-      },
-      "scale": 0.55
-    },
-    "handbook": {
-      "groupBy": [ "mugwort-*" ]
-    }
-  },
   "maxstacksize": 64,
   "variantgroups": [
     {
       "code": "grade",
       "states": [ "1", "2", "3" ]
+    },
+    {
+      "code": "state",
+      "states": [ "raw", "dry", "ground" ]
     }
   ],
   "shape": { "base": "item/resource/mugwort" },
@@ -37,6 +17,64 @@
   "creativeinventory": {
     "general": [ "*" ],
     "items": [ "*" ]
+  },
+  "attributesByType": {
+    "*-raw": {
+      "rackable": true,
+      "toolrackTransform": {
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "translation": { "y": 0 },
+        "scale": 1
+      }
+    },
+    "*-dry": {
+      "displaycaseable": true,
+      "shelvable": true,
+      "displayable": {
+        "shelf": {
+          "size": {
+            "width": 9,
+            "height": 3.5,
+            "length": 9
+          }
+        }
+      },
+      "onDisplayTransform": {
+        "origin": {
+          "x": 0.5,
+          "y": 0,
+          "z": 0.5
+        },
+        "scale": 0.55
+      }
+    }
+  },
+  "transitionablePropsByType": {
+    "*-raw": [
+      {
+        "type": "Dry",
+        "freshHours": { "avg": 0 },
+        "transitionHours": { "avg": 24 },
+        "transitionedStack": {
+          "type": "item",
+          "code": "mugwort-{grade}-dry"
+        },
+        "transitionRatio": 1
+      }
+    ]
+  },
+  "grindingPropsByType": {
+    "*-dry": {
+      "groundStack": {
+        "type": "item",
+        "code": "mugwort-{grade}-ground",
+        "stacksize": 3
+      }
+    }
   },
   "guiTransform": {
     "rotation": {

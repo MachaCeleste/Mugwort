@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Text;
 using Vintagestory.API.Common;
+using Vintagestory.API.MathTools;
 using Vintagestory.Common;
 
 namespace Mugwort
@@ -94,7 +95,7 @@ namespace Mugwort
                     stack.Attributes.SetBool("isLit", true);
                     stack.Attributes.SetInt("durability", stack.Collectible.GetMaxDurability(stack));
                     slot.MarkDirty();
-                    byEntity.World.PlaySoundAt(new AssetLocation("game:sounds/effect/ignite"), byEntity);
+                    byEntity.World.PlaySoundAt(new AssetLocation("sounds/effect/ignite"), byEntity);
                 }
             }
 
@@ -108,6 +109,32 @@ namespace Mugwort
         {
             ItemStack stack = slot.Itemstack;
             if (!stack.Attributes.GetBool("isLit")) return false;
+
+
+            if (byEntity.World.Side == EnumAppSide.Client && secondsUsed > 0.5f)
+            {
+                Vec3d mouthPos = byEntity.Pos.XYZ.Add(byEntity.LocalEyePos).Add(byEntity.SidedPos.GetViewVector().ToVec3d().Mul(0.4));
+
+                SimpleParticleProperties smoke = new SimpleParticleProperties(
+                    1, 2,
+                    ColorUtil.ToRgba(80, 180, 180, 180),
+                    mouthPos,
+                    mouthPos.AddCopy(0.1, 0.1, 0.1),
+                    new Vec3f(-0.05f, 0.1f, -0.05f),
+                    new Vec3f(0.05f, 0.25f, 0.05f),
+                    lifeLength: 2.5f,
+                    gravityEffect: -0.03f,
+                    minSize: 0.1f,
+                    maxSize: 0.3f,
+                    model: EnumParticleModel.Quad
+                    );
+
+                smoke.OpacityEvolve = EvolvingNatFloat.create(EnumTransformFunction.LINEAR, -1f);
+                smoke.SizeEvolve = EvolvingNatFloat.create(EnumTransformFunction.LINEAR, 0.05f);
+                smoke.SelfPropelled = true;
+
+                byEntity.World.SpawnParticles(smoke);
+            }
 
             if (byEntity.World.Side == EnumAppSide.Server && secondsUsed > 1)
             {
@@ -123,9 +150,44 @@ namespace Mugwort
                         byEntity.WatchedAttributes.SetDouble("temporalStability", Math.Min(1.0, sanity + (sanityRestore * 0.5)));
                         byEntity.WatchedAttributes.MarkPathDirty("temporalStability");
                     }
+
+                    UpdateBurnLogic(slot, byEntity, 3);
                 }
             }
             return true;
+        }
+
+        public override void OnHeldInteractStop(float secondsUsed, ItemSlot slot, EntityAgent byEntity, BlockSelection blockSel, EntitySelection entitySel)
+        {
+            base.OnHeldInteractStop(secondsUsed, slot, byEntity, blockSel, entitySel);
+
+            ItemStack stack = slot.Itemstack;
+            if (!stack.Attributes.GetBool("isLit")) return;
+
+            if (byEntity.World.Side == EnumAppSide.Client && secondsUsed > 0.5f)
+            {
+                Vec3d mouthPos = byEntity.Pos.XYZ.Add(byEntity.LocalEyePos).Add(byEntity.SidedPos.GetViewVector().ToVec3d().Mul(0.4));
+
+                SimpleParticleProperties smoke = new SimpleParticleProperties(
+                    1, 2,
+                    ColorUtil.ToRgba(80, 180, 180, 180),
+                    mouthPos,
+                    mouthPos.AddCopy(0.1, 0.1, 0.1),
+                    new Vec3f(-0.05f, 0.1f, -0.05f),
+                    new Vec3f(0.05f, 0.25f, 0.05f),
+                    lifeLength: 2.5f,
+                    gravityEffect: -0.03f,
+                    minSize: 0.1f,
+                    maxSize: 0.3f,
+                    model: EnumParticleModel.Quad
+                    );
+
+                smoke.OpacityEvolve = EvolvingNatFloat.create(EnumTransformFunction.LINEAR, -1f);
+                smoke.SizeEvolve = EvolvingNatFloat.create(EnumTransformFunction.LINEAR, 0.05f);
+                smoke.SelfPropelled = true;
+
+                byEntity.World.SpawnParticles(smoke);
+            }
         }
 
         private void OnTick(float dt)
@@ -147,7 +209,7 @@ namespace Mugwort
             }
         }
 
-        private void UpdateBurnLogic(ItemSlot slot, EntityAgent byEntity)
+        private void UpdateBurnLogic(ItemSlot slot, EntityAgent byEntity, int burnt = 1)
         {
             if (byEntity.World.Side == EnumAppSide.Server)
             {
@@ -155,13 +217,13 @@ namespace Mugwort
 
                 int burn = stack.Collectible.GetRemainingDurability(stack);
 
-                if (burn - 1 <= 0)
+                if (burn - burnt <= 0)
                 {
                     FinishSmoking(slot, byEntity);
                     return;
                 }
 
-                stack.Collectible.DamageItem(byEntity.World, byEntity, slot);
+                stack.Collectible.DamageItem(byEntity.World, byEntity, slot, burnt);
                 slot.MarkDirty();
             }
         }
