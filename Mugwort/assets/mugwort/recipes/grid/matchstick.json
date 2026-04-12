@@ -1,0 +1,111 @@
+[
+  {
+    "ingredientPattern": "KSC",
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:knife-*",
+        "isTool": true,
+        "toolDurabilityCost": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick",
+        "quantity": 2
+      },
+      "C": {
+        "type": "block",
+        "code": "game:jug-*-fired"
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "recipeGroup": 1,
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "mugwort:matchcompound-pitch-hot"
+        },
+        "requiresLitres": 0.05
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "matchstick",
+      "quantity": 6
+    }
+  },
+  {
+    "ingredientPattern": "KSC",
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:knife-*",
+        "isTool": true,
+        "toolDurabilityCost": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick",
+        "quantity": 2
+      },
+      "C": {
+        "type": "block",
+        "code": "game:woodbucket"
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "mugwort:matchcompound-pitch-hot"
+        },
+        "requiresLitres": 0.05
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "matchstick",
+      "quantity": 6
+    }
+  },
+  {
+    "ingredientPattern": "KSC",
+    "ingredients": {
+      "K": {
+        "type": "item",
+        "code": "game:knife-*",
+        "isTool": true,
+        "toolDurabilityCost": 1
+      },
+      "S": {
+        "type": "item",
+        "code": "game:stick",
+        "quantity": 2
+      },
+      "C": {
+        "type": "block",
+        "code": "game:bowl-*-fired"
+      }
+    },
+    "width": 3,
+    "height": 1,
+    "attributes": {
+      "liquidContainerProps": {
+        "requiresContent": {
+          "type": "item",
+          "code": "mugwort:matchcompound-pitch-hot"
+        },
+        "requiresLitres": 0.05
+      }
+    },
+    "output": {
+      "type": "item",
+      "code": "matchstick",
+      "quantity": 6
+    }
+  }
+]

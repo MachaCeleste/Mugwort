@@ -81,7 +81,7 @@
       },
       {
         "type": "item",
-        "code": "mugwort-{grade}",
+        "code": "mugwort-{grade}-raw",
         "quantity": {
           "avg": 3,
           "var": 0.5

@@ -1,0 +1,92 @@
+{
+  "code": "matchstick",
+  "creativeinventory": {
+    "general": [ "*" ],
+    "items": [ "*" ]
+  },
+  "maxstacksize": 64,
+  "shape": { "base": "item/match" },
+  "textures": {
+    "wood": { "base": "game:block/wood/debarked/oak" },
+    "compound": { "base": "block/liquid/matchcompound-cold" }
+  },
+  "attributes": {
+    "handbook": {
+      "groupBy": [ "matchstick" ]
+    }
+  },
+  "storageFlags": 257,
+  "guiTransform": {
+    "translation": {
+      "x": 2,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 149,
+      "y": -36,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0.1,
+      "z": 0.5
+    },
+    "scale": 3.5
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -0.575,
+      "y": -0.07,
+      "z": -0.5
+    },
+    "rotation": {
+      "x": 90,
+      "y": 22.5,
+      "z": -90
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1
+  },
+  "heldLeftTpIdleAnimation": "holdinglanternlefthand",
+  "tpOffHandTransform": {
+    "translation": {
+      "x": -0.575,
+      "y": -0.07,
+      "z": -0.5
+    },
+    "rotation": {
+      "x": 90,
+      "y": 22.5,
+      "z": -90
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1
+  },
+  "groundTransform": {
+    "translation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 4.5
+  }
+}

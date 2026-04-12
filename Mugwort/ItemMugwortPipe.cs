@@ -90,8 +90,18 @@ namespace Mugwort
             {
                 ItemSlot offhand = byEntity.LeftHandItemSlot;
 
-                if (offhand?.Itemstack?.Collectible.Code.Path.Contains("-lit") == true)
+                string offhandPath = offhand?.Itemstack?.Collectible.Code.Path ?? "";
+
+                if (offhandPath.Contains("matchstick") || offhandPath.Contains("-lit"))
                 {
+                    if (offhandPath.Contains("-lit"))
+                        byEntity.ReceiveDamage(new DamageSource() { Source = EnumDamageSource.Internal, Type = EnumDamageType.Fire }, 1f);
+                    else
+                    {
+                        offhand.TakeOut(1);
+                        offhand.MarkDirty();
+                    }
+
                     stack.Attributes.SetBool("isLit", true);
                     stack.Attributes.SetInt("durability", stack.Collectible.GetMaxDurability(stack));
                     slot.MarkDirty();

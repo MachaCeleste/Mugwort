@@ -36,5 +36,11 @@
   "mugwort:item-pipechamber-poker-steel": "Steel Bent Pipe Chamber",
 
   "mugwort:item-pipe-bent-*-*-*": "Mugwort Bent Pipe",
-  "mugwort:item-pipe-poker-*-*-*": "Mugwort Poker Pipe"
+  "mugwort:item-pipe-poker-*-*-*": "Mugwort Poker Pipe",
+
+  "mugwort:item-matchstick": "Match Stick",
+  "mugwort:item-matchcompound-pitch-hot": "Match Compound (Liquid)",
+  "mugwort:item-matchcompound-pitch-cold": "Match Compound (Hardened)",
+  "mugwort:incontainer-item-matchcompound-pitch-hot": "Match Compound (Liquid)",
+  "mugwort:incontainer-item-matchcompound-pitch-cold": "Match Compound (Hardened)"
 }

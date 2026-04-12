@@ -9,7 +9,7 @@
     },
     {
       "code": "state",
-      "states": [ "raw", "dry", "ground" ]
+      "states": [ "raw", "dry", "ground" ] // TODO possibly remove ground, use the bud model i made for the wet/dry and make a ground product using clay as the shape
     }
   ],
   "shape": { "base": "item/resource/mugwort" },
@@ -23,15 +23,25 @@
       "rackable": true,
       "toolrackTransform": {
         "rotation": {
-          "x": 0,
+          "x": 180,
           "y": 0,
           "z": 0
         },
-        "translation": { "y": 0 },
+        "translation": { "y": -0.55 },
         "scale": 1
       }
     },
     "*-dry": {
+      "rackable": true,
+      "toolrackTransform": {
+        "rotation": {
+          "x": 180,
+          "y": 0,
+          "z": 0
+        },
+        "translation": { "y": -0.55 },
+        "scale": 1
+      },
       "displaycaseable": true,
       "shelvable": true,
       "displayable": {
