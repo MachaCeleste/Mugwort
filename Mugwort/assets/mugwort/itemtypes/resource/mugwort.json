@@ -9,10 +9,10 @@
     },
     {
       "code": "state",
-      "states": [ "raw", "dry", "ground" ] // TODO possibly remove ground, use the bud model i made for the wet/dry and make a ground product using clay as the shape
+      "states": [ "raw", "dry" ]
     }
   ],
-  "shape": { "base": "item/resource/mugwort" },
+  "shape": { "base": "item/resource/bud" },
   "textures": { "mugwort": { "base": "block/plant/mugwort{grade}" } },
   "creativeinventory": {
     "general": [ "*" ],
@@ -47,9 +47,9 @@
       "displayable": {
         "shelf": {
           "size": {
-            "width": 9,
-            "height": 3.5,
-            "length": 9
+            "width": 3,
+            "height": 2,
+            "length": 2
           }
         }
       },
@@ -59,7 +59,25 @@
           "y": 0,
           "z": 0.5
         },
-        "scale": 0.55
+        "scale": 1
+      },
+      "groundStorageTransform": {
+        "translation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "rotation": {
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        "origin": {
+          "x": 0.5,
+          "y": 0,
+          "z": 0.5
+        },
+        "scale": 1
       }
     }
   },
@@ -81,7 +99,7 @@
     "*-dry": {
       "groundStack": {
         "type": "item",
-        "code": "mugwort-{grade}-ground",
+        "code": "groundmugwort-{grade}",
         "stacksize": 3
       }
     }
@@ -97,37 +115,42 @@
       "y": 0.09,
       "z": 0.5
     },
-    "scale": 2.2
+    "scale": 5
   },
   "tpHandTransform": {
     "translation": {
-      "x": -2.08,
-      "y": -1.24,
-      "z": -1.22
+      "x": -0.575,
+      "y": -0.07,
+      "z": -0.5
     },
     "rotation": {
-      "x": -31,
-      "y": 11,
-      "z": -98
+      "x": 90,
+      "y": 22.5,
+      "z": -90
     },
-    "scale": 0.38
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1
   },
   "groundTransform": {
     "translation": {
       "x": 0,
-      "y": 0.17,
+      "y": 0,
       "z": 0
     },
     "rotation": {
-      "x": -1,
+      "x": 0,
       "y": 0,
       "z": 0
     },
     "origin": {
       "x": 0.5,
-      "y": 0.17,
+      "y": 0,
       "z": 0.5
     },
-    "scale": 5
+    "scale": 1
   }
 }

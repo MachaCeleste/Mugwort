@@ -1,46 +1,46 @@
 {
-  "mugwort:item-mugwortfibers": "Mugwort Fibers",
+  "*-mugwortfibers": "Mugwort Fibers",
 
-  "mugwort:item-mugwort-*-raw": "Fresh Mugwort Buds",
-  "mugwort:item-mugwort-*-dry": "Dry Mugwort Buds",
-  "mugwort:item-mugwort-*-ground": "Ground Mugwort Buds",
+  "*-mugwort-*-raw": "Fresh Mugwort Bud",
+  "*-mugwort-*-dry": "Dry Mugwort Bud",
+  "*-groundmugwort-*": "Ground Mugwort",
 
-  "mugwort:item-seeds-mugwort-*": "Mugwort Seeds",
+  "*-mugwortextract-*": "Mugwort Extract",
 
-  "mugwort:block-crop-mugwort-*-9": "Mature Mugwort",
-  "mugwort:block-crop-mugwort-*-*": "Growing Mugwort",
+  "*-seeds-mugwort-*": "Mugwort Seeds",
+
+  "*-crop-mugwort-*-9": "Mature Mugwort",
+  "*-crop-mugwort-*-*": "Growing Mugwort",
 
   "Mugwort Grade: {0}": "Mugwort Grade: {0}",
 
-  "mugwort:item-pipebit-oak": "Oak Pipe Bit",
-  "mugwort:item-pipebit-birch": "Birch Pipe Bit",
-  "mugwort:item-pipebit-pine": "Pine Pipe Bit",
-  "mugwort:item-pipebit-maple": "Maple Pipe Bit",
-  "mugwort:item-pipebit-cypress": "Cypress Pipe Bit",
-  "mugwort:item-pipebit-larch": "Larch Pipe Bit",
-  "mugwort:item-pipebit-acacia": "Acacia Pipe Bit",
+  "*-pipebit-oak": "Oak Pipe Bit",
+  "*-pipebit-birch": "Birch Pipe Bit",
+  "*-pipebit-pine": "Pine Pipe Bit",
+  "*-pipebit-maple": "Maple Pipe Bit",
+  "*-pipebit-cypress": "Cypress Pipe Bit",
+  "*-pipebit-larch": "Larch Pipe Bit",
+  "*-pipebit-acacia": "Acacia Pipe Bit",
 
-  "mugwort:item-pipestem-copper": "Copper Pipe Stem",
-  "mugwort:item-pipestem-tinbronze": "Tin Bronze Pipe Stem",
-  "mugwort:item-pipestem-bismuthbronze": "Bismuth Bronze Pipe Stem",
-  "mugwort:item-pipestem-blackbronze": "Black Bronze Pipe Stem",
-  "mugwort:item-pipestem-silver": "Silver Pipe Stem",
-  "mugwort:item-pipestem-gold": "Gold Pipe Stem",
+  "*-pipestem-copper": "Copper Pipe Stem",
+  "*-pipestem-tinbronze": "Tin Bronze Pipe Stem",
+  "*-pipestem-bismuthbronze": "Bismuth Bronze Pipe Stem",
+  "*-pipestem-blackbronze": "Black Bronze Pipe Stem",
+  "*-pipestem-silver": "Silver Pipe Stem",
+  "*-pipestem-gold": "Gold Pipe Stem",
 
-  "mugwort:item-pipechamber-bent-iron": "Iron Bent Pipe Chamber",
-  "mugwort:item-pipechamber-bent-meteoriciron": "Meteoric Iron Bent Pipe Chamber",
-  "mugwort:item-pipechamber-bent-steel": "Steel Bent Pipe Chamber",
+  "*-pipechamber-bent-iron": "Iron Bent Pipe Chamber",
+  "*-pipechamber-bent-meteoriciron": "Meteoric Iron Bent Pipe Chamber",
+  "*-pipechamber-bent-steel": "Steel Bent Pipe Chamber",
 
-  "mugwort:item-pipechamber-poker-iron": "Iron Bent Pipe Chamber",
-  "mugwort:item-pipechamber-poker-meteoriciron": "Meteoric Iron Bent Pipe Chamber",
-  "mugwort:item-pipechamber-poker-steel": "Steel Bent Pipe Chamber",
+  "*-pipechamber-poker-iron": "Iron Bent Pipe Chamber",
+  "*-pipechamber-poker-meteoriciron": "Meteoric Iron Bent Pipe Chamber",
+  "*-pipechamber-poker-steel": "Steel Bent Pipe Chamber",
 
-  "mugwort:item-pipe-bent-*-*-*": "Mugwort Bent Pipe",
-  "mugwort:item-pipe-poker-*-*-*": "Mugwort Poker Pipe",
+  "*-pipe-bent-*-*-*": "Mugwort Bent Pipe",
+  "*-pipe-poker-*-*-*": "Mugwort Poker Pipe",
 
-  "mugwort:item-matchstick": "Match Stick",
-  "mugwort:item-matchcompound-pitch-hot": "Match Compound (Liquid)",
-  "mugwort:item-matchcompound-pitch-cold": "Match Compound (Hardened)",
-  "mugwort:incontainer-item-matchcompound-pitch-hot": "Match Compound (Liquid)",
-  "mugwort:incontainer-item-matchcompound-pitch-cold": "Match Compound (Hardened)"
+  "*-matchstick": "Match Stick",
+  "*-matchcompound-hot": "Match Compound (Liquid)",
+  "*-matchcompound-cold": "Match Compound (Hardened)"
 }

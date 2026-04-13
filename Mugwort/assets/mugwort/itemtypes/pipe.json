@@ -48,6 +48,24 @@
   "attributes": {
     "handbook": {
       "groupBy": [ "pipe-*-*-*-*" ]
+    },
+    "displaycaseable": true,
+    "shelvable": true,
+    "displayable": {
+      "shelf": {
+        "size": {
+          "width": 2,
+          "height": 2,
+          "length": 4
+        },
+        "transform": {
+          "translation": {
+            "x": 0,
+            "y": 0,
+            "z": 0
+          }
+        }
+      }
     }
   },
   "durabilitybytype": {
@@ -112,21 +130,5 @@
       "z": 0.5
     },
     "scale": 4.5
-  },
-  "displayable": {
-    "shelf": {
-      "size": {
-        "width": 2,
-        "height": 2,
-        "length": 4
-      },
-      "transform": {
-        "translation": {
-          "x": 0,
-          "y": 0,
-          "z": 0
-        }
-      }
-    }
   }
 }

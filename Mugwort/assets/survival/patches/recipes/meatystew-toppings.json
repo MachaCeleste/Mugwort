@@ -1,0 +1,12 @@
+[
+  {
+    "op": "add",
+    "path": "/ingredients/8/validStacks/-",
+    "file": "game:recipes/cooking/meatystew.json",
+    "value": {
+      "type": "item",
+      "code": "mugwort:mugwortextract-*",
+      "shapeElement": "bowl/topping/*"
+    }
+  }
+]

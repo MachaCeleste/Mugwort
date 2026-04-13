@@ -40,7 +40,7 @@ namespace Mugwort
             {
                 if (slot.Empty) continue;
                 if (slot.Itemstack.Collectible.Code.Path.Contains("pipe-")) pipeSlot = slot;
-                if (slot.Itemstack.Collectible.Code.Path.Contains("mugwort-")) mugwortSlot = slot;
+                if (slot.Itemstack.Collectible.Code.Path.Contains("groundmugwort-")) mugwortSlot = slot;
             }
 
             if (pipeSlot != null && mugwortSlot != null)

@@ -3,10 +3,6 @@
   "class": "ItemLiquidPortion",
   "variantgroups": [
     {
-      "code": "type",
-      "states": [ "pitch" ]
-    },
-    {
       "code": "state",
       "states": [ "hot", "cold" ]
     }
@@ -15,7 +11,7 @@
   "attributes": {
     "handbook": {
       "ignoreCreativeInvStacks": true,
-      "groupBy": [ "matchcompound-{type}-*" ]
+      "groupBy": [ "matchcompound-*" ]
     },
     "inContainerTexture": { "base": "block/liquid/matchcompound-{state}" },
     "inBowlShape": { "base": "game:block/food/meal/liquid" },
@@ -28,8 +24,13 @@
         "action": "DropContents",
         "stack": {
           "type": "item",
-          "code": "matchcompound-{type}-{state}"
+          "code": "matchcompound-{state}"
         }
+      },
+      "nutritionPropsPerLitre": {
+        "satiety": 0,
+        "health": -6.5,
+        "foodcategory": "NoNutrition"
       }
     }
   },
@@ -46,7 +47,7 @@
             "ucontents": [
               {
                 "type": "item",
-                "code": "mugwort:matchcompound-{type}-{state}",
+                "code": "mugwort:matchcompound-{state}",
                 "makefull": true
               }
             ]
@@ -90,7 +91,7 @@
         "transitionHours": { "avg": 0.01 },
         "transitionedStack": {
           "type": "item",
-          "code": "matchcompound-{type}-cold"
+          "code": "matchcompound-cold"
         },
         "transitionRatio": 1
       }

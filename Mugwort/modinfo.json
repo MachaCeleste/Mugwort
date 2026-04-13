@@ -5,7 +5,7 @@
   "name": "Mugwort Pipes",
   "authors": [ "MachaCeleste" ],
   "description": "Adds mugwort as growable crop and pipes to smoke the harvested plant. Smoking restores temporal stability.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "dependencies": {},
 
   "side": "Universal",

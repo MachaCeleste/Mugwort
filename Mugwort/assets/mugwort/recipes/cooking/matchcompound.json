@@ -1,6 +1,6 @@
 [
   {
-    "code": "matchcompound-pitch-hot",
+    "code": "matchcompound-hot",
     "perishableProps": {
       "type": "Harden",
       "freshHours": { "avg": 4 },
@@ -8,7 +8,7 @@
       "transitionRatio": 1,
       "transitionedStack": {
         "type": "item",
-        "code": "matchcompound-pitch-cold"
+        "code": "matchcompound-cold"
       }
     },
     "shape": { "base": "game:block/food/meal/liquid" },
@@ -39,12 +39,12 @@
     ],
     "cooksInto": {
       "type": "item",
-      "code": "matchcompound-pitch-hot",
+      "code": "matchcompound-hot",
       "quantity": 100
     }
   },
   {
-    "code": "matchcompound-pitch-cold",
+    "code": "matchcompound-cold",
     "perishableProps": {
       "type": "Harden",
       "freshHours": { "avg": 4 },
@@ -52,7 +52,7 @@
       "transitionRatio": 1,
       "transitionedStack": {
         "type": "item",
-        "code": "matchcompound-pitch-cold"
+        "code": "matchcompound-cold"
       }
     },
     "shape": { "base": "game:block/food/meal/liquid" },
@@ -62,7 +62,7 @@
         "validStacks": [
           {
             "type": "item",
-            "code": "matchcompound-pitch-cold"
+            "code": "matchcompound-cold"
           }
         ],
         "minQuantity": 1,
@@ -72,7 +72,7 @@
     ],
     "cooksInto": {
       "type": "item",
-      "code": "matchcompound-pitch-hot",
+      "code": "matchcompound-hot",
       "quantity": 100
     }
   }

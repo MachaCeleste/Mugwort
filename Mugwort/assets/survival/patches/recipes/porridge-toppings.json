@@ -1,0 +1,12 @@
+[
+  {
+    "op": "add",
+    "path": "/ingredients/5/validStacks/-",
+    "file": "game:recipes/cooking/porridge.json",
+    "value": {
+      "type": "item",
+      "code": "mugwort:mugwortextract-*",
+      "shapeElement": "bowl/topping/*"
+    }
+  }
+]

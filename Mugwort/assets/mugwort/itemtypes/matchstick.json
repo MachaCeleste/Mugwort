@@ -17,22 +17,17 @@
   },
   "storageFlags": 257,
   "guiTransform": {
-    "translation": {
-      "x": 2,
-      "y": 0,
-      "z": 0
-    },
     "rotation": {
-      "x": 149,
-      "y": -36,
+      "x": 142,
+      "y": -35,
       "z": 0
     },
     "origin": {
       "x": 0.5,
-      "y": 0.1,
+      "y": 0,
       "z": 0.5
     },
-    "scale": 3.5
+    "scale": 9
   },
   "tpHandTransform": {
     "translation": {
@@ -41,7 +36,7 @@
       "z": -0.5
     },
     "rotation": {
-      "x": 90,
+      "x": -90,
       "y": 22.5,
       "z": -90
     },

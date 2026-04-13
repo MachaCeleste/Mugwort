@@ -1,0 +1,140 @@
+{
+  "code": "mugwortextract",
+  "class": "ItemLiquidPortion",
+  "variantgroups": [
+    {
+      "code": "grade",
+      "states": [ "1", "2", "3" ]
+    }
+  ],
+  "matterState": "liquid",
+  "attributesByType": {
+    "*-1": {
+      "handbook": {
+        "ignoreCreativeInvStacks": true,
+        "groupBy": [ "mugwortextract-*" ]
+      },
+      "inContainerTexture": { "base": "block/liquid/mugwort-1" },
+      "inBowlShape": { "base": "game:/block/food/meal/liquid" },
+      "waterTightContainerProps": {
+        "containable": true,
+        "itemsPerLitre": 100,
+        "texture": { "base": "block/liquid/mugwort-1" },
+        "allowSpill": true,
+        "whenSpilled": {
+          "action": "DropContents",
+          "stack": {
+            "type": "item",
+            "code": "mugwortextract-1"
+          }
+        },
+        "nutritionPropsPerLitre": {
+          "satiety": 80,
+          "foodcategory": "Fruit",
+          "psychedelic": 0.2
+        }
+      }
+    },
+    "*-2": {
+      "handbook": {
+        "ignoreCreativeInvStacks": true,
+        "groupBy": [ "mugwortextract-*" ]
+      },
+      "inContainerTexture": { "base": "block/liquid/mugwort-2" },
+      "inBowlShape": { "base": "game:/block/food/meal/liquid" },
+      "waterTightContainerProps": {
+        "containable": true,
+        "itemsPerLitre": 100,
+        "texture": { "base": "block/liquid/mugwort-2" },
+        "allowSpill": true,
+        "whenSpilled": {
+          "action": "DropContents",
+          "stack": {
+            "type": "item",
+            "code": "mugwortextract-2"
+          }
+        },
+        "nutritionPropsPerLitre": {
+          "satiety": 80,
+          "foodcategory": "Fruit",
+          "psychedelic": 0.4
+        }
+      }
+    },
+    "*-3": {
+      "handbook": {
+        "ignoreCreativeInvStacks": true,
+        "groupBy": [ "mugwortextract-*" ]
+      },
+      "inContainerTexture": { "base": "block/liquid/mugwort-3" },
+      "inBowlShape": { "base": "game:/block/food/meal/liquid" },
+      "waterTightContainerProps": {
+        "containable": true,
+        "itemsPerLitre": 100,
+        "texture": { "base": "block/liquid/mugwort-3" },
+        "allowSpill": true,
+        "whenSpilled": {
+          "action": "DropContents",
+          "stack": {
+            "type": "item",
+            "code": "mugwortextract-3"
+          }
+        },
+        "nutritionPropsPerLitre": {
+          "satiety": 80,
+          "foodcategory": "Fruit",
+          "psychedelic": 0.6
+        }
+      }
+    }
+  },
+  "shape": { "base": "game:item/liquid" },
+  "texture": { "base": "block/liquid/mugwort-{grade}" },
+  "creativeInventoryStacks": [
+    {
+      "tabs": [ "general", "liquids" ],
+      "stacks": [
+        {
+          "type": "block",
+          "code": "game:woodbucket",
+          "attributes": {
+            "ucontents": [
+              {
+                "type": "item",
+                "code": "mugwort:mugwortextract-{grade}",
+                "makefull": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "maxstacksize": 5000,
+  "materialDensity": 120,
+  "guiTransform": {
+    "translation": {
+      "x": 0,
+      "y": 1,
+      "z": 0
+    },
+    "rotation": {
+      "x": 123,
+      "y": -33,
+      "z": -13
+    },
+    "origin": {
+      "x": 0.5,
+      "y": 0,
+      "z": 0.5
+    },
+    "scale": 1.4
+  },
+  "tpHandTransform": {
+    "translation": {
+      "x": -1.5,
+      "y": -1,
+      "z": -1.4
+    }
+  }
+}

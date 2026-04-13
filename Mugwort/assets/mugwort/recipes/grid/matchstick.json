@@ -25,7 +25,7 @@
       "liquidContainerProps": {
         "requiresContent": {
           "type": "item",
-          "code": "mugwort:matchcompound-pitch-hot"
+          "code": "mugwort:matchcompound-hot"
         },
         "requiresLitres": 0.05
       }
@@ -61,7 +61,7 @@
       "liquidContainerProps": {
         "requiresContent": {
           "type": "item",
-          "code": "mugwort:matchcompound-pitch-hot"
+          "code": "mugwort:matchcompound-hot"
         },
         "requiresLitres": 0.05
       }
@@ -97,7 +97,7 @@
       "liquidContainerProps": {
         "requiresContent": {
           "type": "item",
-          "code": "mugwort:matchcompound-pitch-hot"
+          "code": "mugwort:matchcompound-hot"
         },
         "requiresLitres": 0.05
       }
