@@ -29,14 +29,14 @@ namespace Mugwort
             return itemstack.Attributes.GetInt("durability", GetMaxDurability(itemstack));
         }
 
-        public override void OnCreatedByCrafting(ItemSlot[] allInputSlots, ItemSlot outputSlot, IRecipeBase byRecipe)
+        public override void OnCreatedByCrafting(ItemSlot[] allInputslots, ItemSlot outputSlot, GridRecipe byRecipe)
         {
-            base.OnCreatedByCrafting(allInputSlots, outputSlot, byRecipe);
+            base.OnCreatedByCrafting(allInputslots, outputSlot, byRecipe);
 
             ItemSlot pipeSlot = null;
             ItemSlot mugwortSlot = null;
 
-            foreach (var slot in allInputSlots)
+            foreach (var slot in allInputslots)
             {
                 if (slot.Empty) continue;
                 if (slot.Itemstack.Collectible.Code.Path.Contains("pipe-")) pipeSlot = slot;

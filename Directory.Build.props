@@ -2,6 +2,6 @@
   <!-- Set your vs installation here! -->
   <PropertyGroup>
     <!-- <VINTAGE_STORY>$(APPDATA)\Vintagestory</VINTAGE_STORY> -->
-    <VINTAGE_STORY>$(VINTAGE_STORY_1_22)</VINTAGE_STORY>
+    <VINTAGE_STORY>$(VINTAGE_STORY_1_21)</VINTAGE_STORY>
   </PropertyGroup>
 </Project>
